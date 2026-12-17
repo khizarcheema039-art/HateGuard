@@ -1,0 +1,43 @@
+{
+  "temperature": 2.1,
+  "review_threshold": 0.697,
+  "target_deferral_on_validation": 0.15,
+  "lexicon_rule": {
+    "min_count": 8,
+    "min_log_odds": 1.5,
+    "built_from": "training split only"
+  },
+  "confidence_sets": {
+    "uncertain": [
+      0.5,
+      0.5,
+      0.8,
+      0.87
+    ],
+    "borderline": [
+      0.78,
+      0.86,
+      0.94
+    ],
+    "confident": [
+      0.88,
+      0.94,
+      1.0,
+      1.0
+    ]
+  },
+  "disagreement_quantile_breakpoints": [
+    0.12920741808205052,
+    0.21700466398911142,
+    0.3937169194077053
+  ],
+  "active_rule_groups": [
+    "conf",
+    "disagree",
+    "lex"
+  ],
+  "label_convention": {
+    "0": "hateful",
+    "1": "normal"
+  }
+}

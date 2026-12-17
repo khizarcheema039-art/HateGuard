@@ -1,0 +1,7 @@
+{
+  "word_tfidf_accuracy": 0.8363384188626907,
+  "char_tfidf_accuracy": 0.8509015256588072,
+  "holdout_size": 1442,
+  "training_size": 5766,
+  "lexicon_size": 159
+}

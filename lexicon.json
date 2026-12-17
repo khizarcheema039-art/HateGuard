@@ -1,0 +1,956 @@
+[
+  {
+    "word": "bhenchod",
+    "hateful_count": 297,
+    "normal_count": 1,
+    "log_odds": 5.14072762018248
+  },
+  {
+    "word": "gashti",
+    "hateful_count": 64,
+    "normal_count": 0,
+    "log_odds": 4.311168584132659
+  },
+  {
+    "word": "nasal",
+    "hateful_count": 59,
+    "normal_count": 0,
+    "log_odds": 4.231125876459123
+  },
+  {
+    "word": "bharwe",
+    "hateful_count": 119,
+    "normal_count": 1,
+    "log_odds": 4.231125876459121
+  },
+  {
+    "word": "aulad",
+    "hateful_count": 47,
+    "normal_count": 0,
+    "log_odds": 4.007982325144912
+  },
+  {
+    "word": "lanat",
+    "hateful_count": 45,
+    "normal_count": 0,
+    "log_odds": 3.9654227107261164
+  },
+  {
+    "word": "randi",
+    "hateful_count": 309,
+    "normal_count": 6,
+    "log_odds": 3.927443462660899
+  },
+  {
+    "word": "abe",
+    "hateful_count": 42,
+    "normal_count": 0,
+    "log_odds": 3.897981429930584
+  },
+  {
+    "word": "chutiya",
+    "hateful_count": 40,
+    "normal_count": 0,
+    "log_odds": 3.8503533809413293
+  },
+  {
+    "word": "bhaunk",
+    "hateful_count": 81,
+    "normal_count": 1,
+    "log_odds": 3.8503533809413284
+  },
+  {
+    "word": "madarchod",
+    "hateful_count": 39,
+    "normal_count": 0,
+    "log_odds": 3.825660768350958
+  },
+  {
+    "word": "kutte",
+    "hateful_count": 39,
+    "normal_count": 0,
+    "log_odds": 3.825660768350958
+  },
+  {
+    "word": "chutiye",
+    "hateful_count": 35,
+    "normal_count": 0,
+    "log_odds": 3.7203002526931312
+  },
+  {
+    "word": "harami",
+    "hateful_count": 71,
+    "normal_count": 1,
+    "log_odds": 3.7203002526931304
+  },
+  {
+    "word": "beghairt",
+    "hateful_count": 34,
+    "normal_count": 0,
+    "log_odds": 3.6921293757264353
+  },
+  {
+    "word": "sala",
+    "hateful_count": 34,
+    "normal_count": 0,
+    "log_odds": 3.6921293757264353
+  },
+  {
+    "word": "gandu",
+    "hateful_count": 29,
+    "normal_count": 0,
+    "log_odds": 3.5379786958991772
+  },
+  {
+    "word": "bahanchod",
+    "hateful_count": 29,
+    "normal_count": 0,
+    "log_odds": 3.5379786958991772
+  },
+  {
+    "word": "lanati",
+    "hateful_count": 27,
+    "normal_count": 0,
+    "log_odds": 3.4689858244122256
+  },
+  {
+    "word": "kanjar",
+    "hateful_count": 26,
+    "normal_count": 0,
+    "log_odds": 3.4326181802413505
+  },
+  {
+    "word": "bhenchodo",
+    "hateful_count": 25,
+    "normal_count": 0,
+    "log_odds": 3.394877852258504
+  },
+  {
+    "word": "mc",
+    "hateful_count": 24,
+    "normal_count": 0,
+    "log_odds": 3.3556571391052223
+  },
+  {
+    "word": "paidaish",
+    "hateful_count": 23,
+    "normal_count": 0,
+    "log_odds": 3.3148351445849675
+  },
+  {
+    "word": "randdi",
+    "hateful_count": 22,
+    "normal_count": 0,
+    "log_odds": 3.272275530166171
+  },
+  {
+    "word": "lund",
+    "hateful_count": 21,
+    "normal_count": 0,
+    "log_odds": 3.2278237675953374
+  },
+  {
+    "word": "choot",
+    "hateful_count": 20,
+    "normal_count": 0,
+    "log_odds": 3.181303751960445
+  },
+  {
+    "word": "saalay",
+    "hateful_count": 19,
+    "normal_count": 0,
+    "log_odds": 3.1325135877910126
+  },
+  {
+    "word": "lun",
+    "hateful_count": 19,
+    "normal_count": 0,
+    "log_odds": 3.1325135877910126
+  },
+  {
+    "word": "kuttay",
+    "hateful_count": 18,
+    "normal_count": 0,
+    "log_odds": 3.0812202934034616
+  },
+  {
+    "word": "lanti",
+    "hateful_count": 18,
+    "normal_count": 0,
+    "log_odds": 3.0812202934034616
+  },
+  {
+    "word": "chore",
+    "hateful_count": 18,
+    "normal_count": 0,
+    "log_odds": 3.0812202934034616
+  },
+  {
+    "word": "gand",
+    "hateful_count": 36,
+    "normal_count": 1,
+    "log_odds": 3.0545520463213
+  },
+  {
+    "word": "suar",
+    "hateful_count": 17,
+    "normal_count": 0,
+    "log_odds": 3.027153072133186
+  },
+  {
+    "word": "zakat",
+    "hateful_count": 17,
+    "normal_count": 0,
+    "log_odds": 3.027153072133186
+  },
+  {
+    "word": "sale",
+    "hateful_count": 35,
+    "normal_count": 1,
+    "log_odds": 3.027153072133185
+  },
+  {
+    "word": "rundi",
+    "hateful_count": 70,
+    "normal_count": 3,
+    "log_odds": 3.013166830158446
+  },
+  {
+    "word": "kutti",
+    "hateful_count": 16,
+    "normal_count": 0,
+    "log_odds": 2.9699946582932375
+  },
+  {
+    "word": "saali",
+    "hateful_count": 50,
+    "normal_count": 2,
+    "log_odds": 2.969994658293237
+  },
+  {
+    "word": "sali",
+    "hateful_count": 15,
+    "normal_count": 0,
+    "log_odds": 2.909370036476803
+  },
+  {
+    "word": "bhadwe",
+    "hateful_count": 15,
+    "normal_count": 0,
+    "log_odds": 2.909370036476803
+  },
+  {
+    "word": "kutta",
+    "hateful_count": 31,
+    "normal_count": 1,
+    "log_odds": 2.909370036476802
+  },
+  {
+    "word": "gaand",
+    "hateful_count": 46,
+    "normal_count": 2,
+    "log_odds": 2.8883166272789698
+  },
+  {
+    "word": "chut",
+    "hateful_count": 14,
+    "normal_count": 0,
+    "log_odds": 2.844831515339232
+  },
+  {
+    "word": "khusray",
+    "hateful_count": 14,
+    "normal_count": 0,
+    "log_odds": 2.844831515339232
+  },
+  {
+    "word": "phudi",
+    "hateful_count": 29,
+    "normal_count": 1,
+    "log_odds": 2.844831515339231
+  },
+  {
+    "word": "tatti",
+    "hateful_count": 13,
+    "normal_count": 0,
+    "log_odds": 2.77583864385228
+  },
+  {
+    "word": "fucking",
+    "hateful_count": 13,
+    "normal_count": 0,
+    "log_odds": 2.77583864385228
+  },
+  {
+    "word": "bhonk",
+    "hateful_count": 12,
+    "normal_count": 0,
+    "log_odds": 2.7017306716985585
+  },
+  {
+    "word": "lode",
+    "hateful_count": 12,
+    "normal_count": 0,
+    "log_odds": 2.7017306716985585
+  },
+  {
+    "word": "aukat",
+    "hateful_count": 12,
+    "normal_count": 0,
+    "log_odds": 2.7017306716985585
+  },
+  {
+    "word": "haramkhor",
+    "hateful_count": 12,
+    "normal_count": 0,
+    "log_odds": 2.7017306716985585
+  },
+  {
+    "word": "najaiz",
+    "hateful_count": 12,
+    "normal_count": 0,
+    "log_odds": 2.7017306716985585
+  },
+  {
+    "word": "khore",
+    "hateful_count": 12,
+    "normal_count": 0,
+    "log_odds": 2.7017306716985585
+  },
+  {
+    "word": "beghairat",
+    "hateful_count": 38,
+    "normal_count": 2,
+    "log_odds": 2.7017306716985576
+  },
+  {
+    "word": "bharway",
+    "hateful_count": 11,
+    "normal_count": 0,
+    "log_odds": 2.621687964025022
+  },
+  {
+    "word": "phattu",
+    "hateful_count": 11,
+    "normal_count": 0,
+    "log_odds": 2.621687964025022
+  },
+  {
+    "word": "bosdk",
+    "hateful_count": 11,
+    "normal_count": 0,
+    "log_odds": 2.621687964025022
+  },
+  {
+    "word": "khanzeer",
+    "hateful_count": 11,
+    "normal_count": 0,
+    "log_odds": 2.621687964025022
+  },
+  {
+    "word": "tuje",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "mandi",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "chudwa",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "frosh",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "olad",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "agents",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "randiyo",
+    "hateful_count": 10,
+    "normal_count": 0,
+    "log_odds": 2.534676587035392
+  },
+  {
+    "word": "jahil",
+    "hateful_count": 21,
+    "normal_count": 1,
+    "log_odds": 2.534676587035391
+  },
+  {
+    "word": "laanat",
+    "hateful_count": 21,
+    "normal_count": 1,
+    "log_odds": 2.534676587035391
+  },
+  {
+    "word": "bc",
+    "hateful_count": 237,
+    "normal_count": 21,
+    "log_odds": 2.5180095345501803
+  },
+  {
+    "word": "kutya",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "kutty",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "begherat",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "bayghart",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "madar",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "ladki",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "jnu",
+    "hateful_count": 9,
+    "normal_count": 0,
+    "log_odds": 2.4393664072310672
+  },
+  {
+    "word": "saale",
+    "hateful_count": 19,
+    "normal_count": 1,
+    "log_odds": 2.4393664072310663
+  },
+  {
+    "word": "bsdk",
+    "hateful_count": 19,
+    "normal_count": 1,
+    "log_odds": 2.4393664072310663
+  },
+  {
+    "word": "tera",
+    "hateful_count": 85,
+    "normal_count": 8,
+    "log_odds": 2.393904033154309
+  },
+  {
+    "word": "fuck",
+    "hateful_count": 18,
+    "normal_count": 1,
+    "log_odds": 2.3880731128435153
+  },
+  {
+    "word": "jaise",
+    "hateful_count": 36,
+    "normal_count": 3,
+    "log_odds": 2.3614048657613553
+  },
+  {
+    "word": "betha",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "aukaat",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "namard",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "zardari",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "kuttiya",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "sazishi",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "bhosra",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "mulle",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "patwari",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "bharwa",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "chuda",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "tay",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "bollywood",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "munafiq",
+    "hateful_count": 8,
+    "normal_count": 0,
+    "log_odds": 2.3340058915732405
+  },
+  {
+    "word": "lakh",
+    "hateful_count": 17,
+    "normal_count": 1,
+    "log_odds": 2.3340058915732396
+  },
+  {
+    "word": "maa",
+    "hateful_count": 225,
+    "normal_count": 27,
+    "log_odds": 2.2251118033341033
+  },
+  {
+    "word": "chod",
+    "hateful_count": 111,
+    "normal_count": 13,
+    "log_odds": 2.216222855916856
+  },
+  {
+    "word": "desh",
+    "hateful_count": 21,
+    "normal_count": 2,
+    "log_odds": 2.1292114789272274
+  },
+  {
+    "word": "bache",
+    "hateful_count": 21,
+    "normal_count": 2,
+    "log_odds": 2.1292114789272274
+  },
+  {
+    "word": "nawaz",
+    "hateful_count": 27,
+    "normal_count": 3,
+    "log_odds": 2.082691463292335
+  },
+  {
+    "word": "samjha",
+    "hateful_count": 13,
+    "normal_count": 1,
+    "log_odds": 2.082691463292334
+  },
+  {
+    "word": "chudai",
+    "hateful_count": 13,
+    "normal_count": 1,
+    "log_odds": 2.082691463292334
+  },
+  {
+    "word": "aulaad",
+    "hateful_count": 19,
+    "normal_count": 2,
+    "log_odds": 2.0339012991229026
+  },
+  {
+    "word": "bachay",
+    "hateful_count": 25,
+    "normal_count": 3,
+    "log_odds": 2.008583491138613
+  },
+  {
+    "word": "jesi",
+    "hateful_count": 18,
+    "normal_count": 2,
+    "log_odds": 1.9826080047353516
+  },
+  {
+    "word": "bachy",
+    "hateful_count": 30,
+    "normal_count": 4,
+    "log_odds": 1.9613306062880662
+  },
+  {
+    "word": "tarah",
+    "hateful_count": 23,
+    "normal_count": 3,
+    "log_odds": 1.9285407834650767
+  },
+  {
+    "word": "muh",
+    "hateful_count": 35,
+    "normal_count": 5,
+    "log_odds": 1.9285407834650758
+  },
+  {
+    "word": "lant",
+    "hateful_count": 11,
+    "normal_count": 1,
+    "log_odds": 1.9285407834650758
+  },
+  {
+    "word": "halala",
+    "hateful_count": 83,
+    "normal_count": 13,
+    "log_odds": 1.9285407834650754
+  },
+  {
+    "word": "niazi",
+    "hateful_count": 34,
+    "normal_count": 5,
+    "log_odds": 1.90036990649838
+  },
+  {
+    "word": "abay",
+    "hateful_count": 22,
+    "normal_count": 3,
+    "log_odds": 1.8859811690462802
+  },
+  {
+    "word": "abey",
+    "hateful_count": 16,
+    "normal_count": 2,
+    "log_odds": 1.8713823696251275
+  },
+  {
+    "word": "charsi",
+    "hateful_count": 65,
+    "normal_count": 11,
+    "log_odds": 1.8415294064754462
+  },
+  {
+    "word": "choda",
+    "hateful_count": 10,
+    "normal_count": 1,
+    "log_odds": 1.8415294064754457
+  },
+  {
+    "word": "tujh",
+    "hateful_count": 10,
+    "normal_count": 1,
+    "log_odds": 1.8415294064754457
+  },
+  {
+    "word": "teray",
+    "hateful_count": 10,
+    "normal_count": 1,
+    "log_odds": 1.8415294064754457
+  },
+  {
+    "word": "salman",
+    "hateful_count": 15,
+    "normal_count": 2,
+    "log_odds": 1.810757747808693
+  },
+  {
+    "word": "jaisi",
+    "hateful_count": 15,
+    "normal_count": 2,
+    "log_odds": 1.810757747808693
+  },
+  {
+    "word": "rona",
+    "hateful_count": 52,
+    "normal_count": 9,
+    "log_odds": 1.8044881347950974
+  },
+  {
+    "word": "bakwas",
+    "hateful_count": 20,
+    "normal_count": 3,
+    "log_odds": 1.795009390840554
+  },
+  {
+    "word": "tumhara",
+    "hateful_count": 20,
+    "normal_count": 3,
+    "log_odds": 1.795009390840554
+  },
+  {
+    "word": "paida",
+    "hateful_count": 35,
+    "normal_count": 6,
+    "log_odds": 1.774390103637817
+  },
+  {
+    "word": "teri",
+    "hateful_count": 224,
+    "normal_count": 43,
+    "log_odds": 1.76869208252318
+  },
+  {
+    "word": "modi",
+    "hateful_count": 29,
+    "normal_count": 5,
+    "log_odds": 1.7462192266711218
+  },
+  {
+    "word": "tery",
+    "hateful_count": 19,
+    "normal_count": 3,
+    "log_odds": 1.7462192266711218
+  },
+  {
+    "word": "bap",
+    "hateful_count": 14,
+    "normal_count": 2,
+    "log_odds": 1.7462192266711218
+  },
+  {
+    "word": "bachi",
+    "hateful_count": 9,
+    "normal_count": 1,
+    "log_odds": 1.746219226671121
+  },
+  {
+    "word": "begairat",
+    "hateful_count": 9,
+    "normal_count": 1,
+    "log_odds": 1.746219226671121
+  },
+  {
+    "word": "paise",
+    "hateful_count": 9,
+    "normal_count": 1,
+    "log_odds": 1.746219226671121
+  },
+  {
+    "word": "caa",
+    "hateful_count": 9,
+    "normal_count": 1,
+    "log_odds": 1.746219226671121
+  },
+  {
+    "word": "sasti",
+    "hateful_count": 9,
+    "normal_count": 1,
+    "log_odds": 1.746219226671121
+  },
+  {
+    "word": "bolna",
+    "hateful_count": 9,
+    "normal_count": 1,
+    "log_odds": 1.746219226671121
+  },
+  {
+    "word": "haram",
+    "hateful_count": 23,
+    "normal_count": 4,
+    "log_odds": 1.7053972321508661
+  },
+  {
+    "word": "gandi",
+    "hateful_count": 18,
+    "normal_count": 3,
+    "log_odds": 1.6949259322835708
+  },
+  {
+    "word": "behen",
+    "hateful_count": 18,
+    "normal_count": 3,
+    "log_odds": 1.6949259322835708
+  },
+  {
+    "word": "hijra",
+    "hateful_count": 108,
+    "normal_count": 22,
+    "log_odds": 1.6926349805370147
+  },
+  {
+    "word": "dunga",
+    "hateful_count": 13,
+    "normal_count": 2,
+    "log_odds": 1.6772263551841702
+  },
+  {
+    "word": "terrorist",
+    "hateful_count": 13,
+    "normal_count": 2,
+    "log_odds": 1.6772263551841702
+  },
+  {
+    "word": "ahmaq",
+    "hateful_count": 40,
+    "normal_count": 8,
+    "log_odds": 1.6531288036051093
+  },
+  {
+    "word": "sharam",
+    "hateful_count": 26,
+    "normal_count": 5,
+    "log_odds": 1.640858711013295
+  },
+  {
+    "word": "sharif",
+    "hateful_count": 17,
+    "normal_count": 3,
+    "log_odds": 1.640858711013295
+  },
+  {
+    "word": "ghatiya",
+    "hateful_count": 8,
+    "normal_count": 1,
+    "log_odds": 1.6408587110132942
+  },
+  {
+    "word": "mu",
+    "hateful_count": 8,
+    "normal_count": 1,
+    "log_odds": 1.6408587110132942
+  },
+  {
+    "word": "shareef",
+    "hateful_count": 8,
+    "normal_count": 1,
+    "log_odds": 1.6408587110132942
+  },
+  {
+    "word": "olaad",
+    "hateful_count": 8,
+    "normal_count": 1,
+    "log_odds": 1.6408587110132942
+  },
+  {
+    "word": "aaja",
+    "hateful_count": 8,
+    "normal_count": 1,
+    "log_odds": 1.6408587110132942
+  },
+  {
+    "word": "hamid",
+    "hateful_count": 8,
+    "normal_count": 1,
+    "log_odds": 1.6408587110132942
+  },
+  {
+    "word": "todne",
+    "hateful_count": 12,
+    "normal_count": 2,
+    "log_odds": 1.6031183830304485
+  },
+  {
+    "word": "baji",
+    "hateful_count": 12,
+    "normal_count": 2,
+    "log_odds": 1.6031183830304485
+  },
+  {
+    "word": "ammi",
+    "hateful_count": 12,
+    "normal_count": 2,
+    "log_odds": 1.6031183830304485
+  },
+  {
+    "word": "admi",
+    "hateful_count": 12,
+    "normal_count": 2,
+    "log_odds": 1.6031183830304485
+  },
+  {
+    "word": "gali",
+    "hateful_count": 20,
+    "normal_count": 4,
+    "log_odds": 1.5718658395263434
+  },
+  {
+    "word": "bhen",
+    "hateful_count": 76,
+    "normal_count": 18,
+    "log_odds": 1.5361477569242643
+  },
+  {
+    "word": "shakal",
+    "hateful_count": 23,
+    "normal_count": 5,
+    "log_odds": 1.5230756753569121
+  },
+  {
+    "word": "magar",
+    "hateful_count": 11,
+    "normal_count": 2,
+    "log_odds": 1.5230756753569121
+  },
+  {
+    "word": "bahan",
+    "hateful_count": 11,
+    "normal_count": 2,
+    "log_odds": 1.5230756753569121
+  },
+  {
+    "word": "shame",
+    "hateful_count": 15,
+    "normal_count": 3,
+    "log_odds": 1.5230756753569121
+  },
+  {
+    "word": "lete",
+    "hateful_count": 11,
+    "normal_count": 2,
+    "log_odds": 1.5230756753569121
+  }
+]
